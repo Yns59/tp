@@ -1,0 +1,10 @@
+Servi par : <strong>CT111</strong></p>
+Servi par : <strong>tp2</strong></p>
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 14 Dec 2026 13:48:50 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: ct111
+
