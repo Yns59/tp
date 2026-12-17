@@ -1,0 +1,26 @@
+2026-12-17 10:58:10 | TEST | Test manuel
+2026-12-17 10:58:40 | TEST | Test manuel
+2026-12-17 11:54:21 | VIP Oreade indisponible | RESOLVED
+2026-12-17 11:54:22 | TEST2 | depuis zabbix
+2026-12-17 11:56:51 | VIP Oreade indisponible | RESOLVED
+2026-12-17 12:00:22 | VIP Oreade indisponible | PROBLEM
+2026-12-17 12:01:21 | VIP Oreade indisponible | RESOLVED
+2026-12-17 12:39:51 | VIP Oreade indisponible | PROBLEM
+2026-12-17 12:48:21 | VIP Oreade indisponible | RESOLVED
+2026-12-17 13:03:34 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:03:50 | Supervision Oreade indisponible | PROBLEM
+2026-12-17 13:05:33 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | RESOLVED
+2026-12-17 13:10:20 | Supervision Oreade indisponible | RESOLVED
+2026-12-17 13:28:32 | Linux: FS [/]: Space is low (used > 80%, total 7.8GB) | PROBLEM
+2026-12-17 13:28:54 | Espace disque faible | PROBLEM
+2026-12-17 13:30:54 | Espace disque faible | RESOLVED
+2026-12-17 13:31:32 | Linux: FS [/]: Space is low (used > 80%, total 7.8GB) | RESOLVED
+2026-12-17 13:35:33 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:36:06 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:36:09 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:43:06 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | RESOLVED
+2026-12-17 13:43:09 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | RESOLVED
+2026-12-17 13:47:33 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | RESOLVED
+2026-12-17 13:54:06 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:54:09 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM
+2026-12-17 13:54:33 | Linux: Load average is too high (per CPU load over 1.5 for 5m) | PROBLEM

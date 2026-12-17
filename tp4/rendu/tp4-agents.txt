@@ -1,0 +1,11 @@
+2
+2
+1
+0
+f883e6d Lots 2 et 3 : monitoring, agents, alertes
+75ca240 Lot 2 et 3 : monitoring, sorties agents, alertes
+b8a0756 TP4 - Configuration Zabbix et supervision du cluster
+69efd48 Ajout du rôle monitoring (agent2 + clés cluster)
+ce638a5 Secret cluster chiffre
+eca2a71 OreadeTrack 1.1 - rolling update
+00dacb6 Role web Oreade - etat de reference v1.0

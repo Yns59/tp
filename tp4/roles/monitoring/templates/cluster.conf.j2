@@ -1,0 +1,2 @@
+UserParameter=cluster.nodes.online,sudo -n crm_mon -1 -X | grep -c 'online="true"'
+UserParameter=cluster.vip.local,ip -4 addr show | grep -c '10.20.10.200'
