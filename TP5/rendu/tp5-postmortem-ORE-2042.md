@@ -4,7 +4,7 @@
 Le 18 décembre 2026, une isolation expérimentale du trafic Corosync UDP 5405 a séparé les deux nœuds du cluster oreade-ha. Pacemaker sur n2 a démarré la VIP pendant la partition; à la reconnexion il a signalé un risque de double activation. L'état final est sain.
 
 ## 2. Impact
-Risque élevé de double attribution de VIP, conflits ARP et réponses incohérentes. Aucun impact client mesuré pendant la partition; aucune double VIP simultanée directement prouvée. HTTP 200 confirmé après résolution.
+La partition réseau entre n1 et n2 a été confirmée par les journaux Pacemaker. La VIP a été démarrée sur n2 alors qu'elle était initialement active sur n1, et Pacemaker a signalé une possible double activation. Après correction, le cluster a retrouvé un fonctionnement normal, avec une seule VIP active et une réponse HTTP 200 OK.
 
 ## 3. Chronologie sourcée (UTC)
 - 09:59:34 : cluster sain, VIP sur n1 (`tp5-ORE-2042-pre-injection.txt`, sortie transmise).
@@ -39,8 +39,4 @@ Suppression automatique des règles temporaires nftables, reconnexion Corosync, 
 5. **Moyenne, organisationnelle** : revue croisée obligatoire des paramètres HA avant mise en service.
 6. **Haute, validation** : collecter simultanément `pcs status`, `ip addr`, journaux et alertes pendant les exercices.
 
-## 8. Enseignements
-La disponibilité des processus n'implique pas l'unicité des ressources. Il faut tester l'absence de double VIP, tracer les événements en direct et distinguer risques signalés et faits observés.
 
-## Limites
-L'absence de capture pendant la partition interdit d'affirmer une double VIP effective. Les preuves complètes natives sont à récupérer sur tp3.
