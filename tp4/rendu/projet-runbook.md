@@ -13,7 +13,7 @@
 
 ---
 
-## Alerte : <NOM_EXACT_DECLENCHEUR_CLUSTER_DEGRADE> — sévérité <SEVERITE>
+## Alerte : Cluster Oreade degrade — sévérité <SEVERITE>
 **Ce que ça veut dire :** Au moins un nœud du cluster n'est plus opérationnel ou une ressource de redondance est absente/arrêtée, réduisant la tolérance aux pannes.
 **Impact client probable :** dégradé (ou aucun si le second nœud porte tout proprement, mais plus de redondance).
 **Premières vérifications** (dans l'ordre, commande et résultat attendu si tout va bien) :
@@ -26,7 +26,7 @@
 
 ---
 
-## Alerte : <NOM_EXACT_DECLENCHEUR_SPLIT_BRAIN> — sévérité <SEVERITE>
+## Alerte : Split-brain Oreade suspecte — sévérité <SEVERITE>
 **Ce que ça veut dire :** Une situation de partitionnement ou d'incohérence d'état du cluster est suspectée (par exemple perte de communication inter-nœuds ou conflit potentiel sur l'état/VIP).
 **Impact client probable :** données incohérentes / service coupé.
 **Premières vérifications** (dans l'ordre, commande et résultat attendu si tout va bien) :
@@ -39,7 +39,7 @@
 
 ---
 
-## Alerte : <NOM_EXACT_DECLENCHEUR_VERSION_APP> — sévérité <SEVERITE>
+## Alerte : Cluster dégradé — sévérité <SEVERITE>
 **Ce que ça veut dire :** La page ou la réponse servie sur `10.20.10.200` ne correspond plus à la version attendue de l'application.
 **Impact client probable :** dégradé (ou données incohérentes selon la nature de la différence de version).
 **Premières vérifications** (dans l'ordre, commande et résultat attendu si tout va bien) :
