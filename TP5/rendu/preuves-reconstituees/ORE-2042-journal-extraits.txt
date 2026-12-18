@@ -1,0 +1,11 @@
+TRANSCRIPTION des journaux communiqués, pas export natif.
+Dec 18 10:02:07 tp2 pacemaker-based: Node n1 state is now lost
+Dec 18 10:02:08 tp2 pacemaker-schedulerd: On loss of quorum: Ignore
+Dec 18 10:02:08 tp2 pacemaker-schedulerd: Actions: Start oreade_vip ( n2 )
+Dec 18 10:02:08 tp2 IPaddr2(oreade_vip): Adding inet address 10.20.10.200/24 to device eth0
+Dec 18 10:03:11 tp2 pacemaker-controld: Node n1 state is now member
+Dec 18 10:03:13 tp2 pacemaker-schedulerd: error: ocf resource oreade_vip might be active on 2 nodes (attempting recovery)
+Dec 18 10:03:13 tp2 pacemaker-schedulerd: error: systemd resource oreade_nginx might be active on 2 nodes (attempting recovery)
+Dec 18 10:03:18 CT111 pacemaker-controld: Result of stop operation for oreade_vip on n1: OK
+Dec 18 10:03:19 tp2 pacemaker-controld: Result of start operation for oreade_vip on n2: OK
+18/12/2026 10:04:41 UTC HTTP/1.1 200 OK; VIP uniquement sur n2; NETTOYAGE_OK n1 et n2.

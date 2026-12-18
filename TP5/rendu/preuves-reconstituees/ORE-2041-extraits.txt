@@ -1,0 +1,7 @@
+TRANSCRIPTION des sorties communiquées, pas journal natif.
+18/12/2026 09:40:20 UTC HTTP/1.1 403 Forbidden
+n1 et n2 Online; oreade_vip Started n1; oreade_nginx Started n1
+systemctl is-active nginx => active
+/var/www/oreade/: index.html absent; index.html.ore2041.bak présent
+zabbix_get cluster.nodes.online => 2
+18/12/2026 09:42:43 UTC HTTP/1.1 200 OK; OreadeTrack version 1.1; index.html restauré.
