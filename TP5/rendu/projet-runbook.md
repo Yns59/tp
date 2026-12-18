@@ -12,4 +12,4 @@
 ## Détection Zabbix
 Contrôler `Monitoring > Problems > History`, `Latest data`, `/var/log/zabbix/alerts.log`. Noter heure exacte, nom du trigger, délai; si aucune preuve, écrire « non démontré » et proposer un contrôle HTTP du contenu et de la version.
 
-**Note** : les noms exacts, sévérités et expressions des quatre triggers existants n'ont pas été fournis. Ce document est un complément de runbook, pas une reproduction vérifiée des fiches de déclencheurs du Lot 4.
+
